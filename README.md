@@ -56,3 +56,4 @@
 | 53 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | 202 ms | 157.6 MB | [Solution](Array/count-primes.cpp) |
 | 54 | [Prime In Diagonal](https://leetcode.com/problems/prime-in-diagonal/) | Easy | Array, Math, Matrix, Number Theory | 3 ms | 39.3 MB | [Solution](Array/prime-in-diagonal.cpp) |
 | 54 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | Medium | Array, Math, Number Theory, Primality Test | 99 ms | 108.5 MB | [Solution](Array/maximum-prime-difference.cpp) |
+| 55 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | 23 ms | 27.4 MB | [Solution](Array/group-anagrams.cpp) |

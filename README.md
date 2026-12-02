@@ -59,3 +59,4 @@
 | 55 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | 23 ms | 27.4 MB | [Solution](Array/group-anagrams.cpp) |
 | 56 | [Number of Subarrays With GCD Equal to K](https://leetcode.com/problems/number-of-subarrays-with-gcd-equal-to-k/) | Medium | Array, Math, Number Theory | 8 ms | 12.6 MB | [Solution](Array/number-of-subarrays-with-gcd-equal-to-k.cpp) |
 | 57 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy | Math, Number Theory | 0 ms | 8.5 MB | [Solution](Math/gcd-of-odd-and-even-sums.cpp) |
+| 58 | [Number of Subarrays With LCM Equal to K](https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/) | Medium | Array, Math, Number Theory | 0 ms | 8 MB | [Solution](Array/number-of-subarrays-with-lcm-equal-to-k.cpp) |

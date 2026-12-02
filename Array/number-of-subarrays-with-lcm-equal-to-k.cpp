@@ -16,6 +16,7 @@ public:
             for(int j = i;j<n;j++){
                 curr = lcm(curr,nums[j]);
                 if(curr == k) cnt++;
+                if(curr>k) break;
             }
         }
         return cnt;

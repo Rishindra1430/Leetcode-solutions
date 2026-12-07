@@ -60,3 +60,4 @@
 | 56 | [Number of Subarrays With GCD Equal to K](https://leetcode.com/problems/number-of-subarrays-with-gcd-equal-to-k/) | Medium | Array, Math, Number Theory | 8 ms | 12.6 MB | [Solution](Array/number-of-subarrays-with-gcd-equal-to-k.cpp) |
 | 57 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy | Math, Number Theory | 0 ms | 8.5 MB | [Solution](Math/gcd-of-odd-and-even-sums.cpp) |
 | 59 | [Number of Subarrays With LCM Equal to K](https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/) | Medium | Array, Math, Number Theory | 7 ms | 13.2 MB | [Solution](Array/number-of-subarrays-with-lcm-equal-to-k.cpp) |
+| 59 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | Array, Two Pointers, Binary Search, Sorting | 2 ms | 16.8 MB | [Solution](Array/find-the-distance-value-between-two-arrays.cpp) |

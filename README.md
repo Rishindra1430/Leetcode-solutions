@@ -62,3 +62,4 @@
 | 59 | [Number of Subarrays With LCM Equal to K](https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/) | Medium | Array, Math, Number Theory | 7 ms | 13.2 MB | [Solution](Array/number-of-subarrays-with-lcm-equal-to-k.cpp) |
 | 59 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | Array, Two Pointers, Binary Search, Sorting | 2 ms | 16.8 MB | [Solution](Array/find-the-distance-value-between-two-arrays.cpp) |
 | 60 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String | 4 ms | 9.3 MB | [Solution](Hash-Table/isomorphic-strings.cpp) |
+| 61 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | 0 ms | 8.7 MB | [Solution](String/length-of-last-word.cpp) |

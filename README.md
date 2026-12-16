@@ -21,7 +21,6 @@
 | 20 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | 0 ms | 7.8 MB | [Solution](Hash-Table/valid-anagram.cpp) |
 | 20 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium | Hash Table, String, Sliding Window | 3 ms | 11 MB | [Solution](Hash-Table/number-of-substrings-containing-all-three-characters.cpp) |
 | 21 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | 12 ms | 10.9 MB | [Solution](Hash-Table/longest-repeating-character-replacement.cpp) |
-| 21 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum | 4 ms | 34.9 MB | [Solution](Array/binary-subarrays-with-sum.cpp) |
 | 23 | [Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | Medium | Array, Hash Table, Math, Sliding Window, Prefix Sum | 16 ms | 77.9 MB | [Solution](Array/count-number-of-nice-subarrays.cpp) |
 | 24 | [K Divisible Elements Subarrays](https://leetcode.com/problems/k-divisible-elements-subarrays/) | Medium | Array, Hash Table, Trie, Rolling Hash, Hash Function, Enumeration | 901 ms | 236.1 MB | [Solution](Array/k-divisible-elements-subarrays.cpp) |
 | 25 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming, Queue, Monotonic Queue | 0 ms | 43.6 MB | [Solution](Array/maximum-sum-circular-subarray.cpp) |
@@ -63,3 +62,4 @@
 | 59 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | Array, Two Pointers, Binary Search, Sorting | 2 ms | 16.8 MB | [Solution](Array/find-the-distance-value-between-two-arrays.cpp) |
 | 60 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String | 4 ms | 9.3 MB | [Solution](Hash-Table/isomorphic-strings.cpp) |
 | 61 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | 0 ms | 8.7 MB | [Solution](String/length-of-last-word.cpp) |
+| 62 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum | 22 ms | 38.5 MB | [Solution](Array/binary-subarrays-with-sum.cpp) |

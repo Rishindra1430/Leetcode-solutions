@@ -1,26 +1,19 @@
 class Solution {
 public:
-    int goalNum(vector<int> nums, int goal){
-        int l=0 ;
-        int r = 0;
-        int sum =0 ;
-        int cnt = 0;
-        if(goal<0){
-            return 0;
-        }
-        while(r<nums.size()){
-            sum+=nums[r];
-            while(sum > goal){
-                sum = sum - nums[l];
-                l++;
+    int numSubarraysWithSum(vector<int>& nums, int goal) {
+        int n = nums.size();
+        unordered_map<int,int> mpp;
+        mpp[0] = 1;
+        int preSum = 0;
+        int cnt =0;
+        for(int i =0 ;i<n;i++){
+            preSum += nums[i];
+            if(mpp.find(preSum - goal) != mpp.end()){
+                cnt+=mpp[preSum - goal];
             }
-            cnt+=r-l+1;
-            r++;
+            mpp[preSum]++;
         }
         return cnt;
     }
-    int numSubarraysWithSum(vector<int>& nums, int goal) {
-        
-       return goalNum(nums,goal) - goalNum(nums,goal - 1);
-    }
+
 };

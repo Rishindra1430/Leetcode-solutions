@@ -65,3 +65,4 @@
 | 62 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum | 22 ms | 38.5 MB | [Solution](Array/binary-subarrays-with-sum.cpp) |
 | 62 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | 24 ms | 88.3 MB | [Solution](Array/contiguous-array.cpp) |
 | 63 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | 10 ms | 13.2 MB | [Solution](Hash-Table/roman-to-integer.cpp) |
+| 64 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | Misc | 28 ms | 277.9 MB | [Solution](Misc/minimum-lights-to-illuminate-a-road.cpp) |
